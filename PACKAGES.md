@@ -46,6 +46,14 @@ Start a fresh Codex session in that project and confirm the installed skill is a
 
 Encore's supplied configuration disables implicit invocation. The RLGWO package does not supply an implicit-invocation override. The release qualification records the actual host and route observed; neither this layout nor a successful explicit invocation establishes automatic triggering or support for every host. Other hosts need their own supported whole-folder installation procedure and appropriate qualification.
 
+## Qualification status of the 0.1.0 candidate
+
+The archives have passed complete-member and byte-identity checks, independent packaging review, deterministic rebuild comparison, and deliberate missing-reference and changed-byte rejection controls. Those results establish the distribution bytes.
+
+**Native installed-use qualification is incomplete.** The prepared check uses project-local installations of these exact archives with Codex CLI **0.172.0-alpha.2** on Linux and explicit selection of the installed skill path. In the preparation environment, the first App Server startup failed because its default SQLite state directory was not writable. A second startup using the documented per-process SQLite directory setting still failed on a read-only filesystem before initialization. Neither attempt reached native discovery or a model turn. This is an unavailable host observation, not an observed skill-behavior failure or a successful installed-use test.
+
+The release order must receive actual discovery and explicit use on a working supported host before publication. General host compatibility, automatic invocation and live GitHub writes are not established by the archive checks or the historical trials. See [R-0008](https://github.com/theislampill/RLGWO/issues/15) for the current qualification and release decision.
+
 ## Build the release assets
 
 Use Python 3.10 or later from the repository root. Choose a new or existing output directory on a filesystem that supports hard links.

@@ -43,7 +43,7 @@ Start by finding the existing obligation, including closed records. Read a curre
 | An obvious, authorized spelling or equivalent-link correction | Make the bounded correction and verify it. A new work order is unnecessary. |
 | New evidence or a changed requirement within an existing obligation | Propose an amendment on its Rockstar. Preserve what was previously accepted; reopen that Rockstar when renewed substantive work requires it. |
 | A distinct obligation that an adequate amendment would lose | Propose a new Rockstar, explaining the separate responsibility or acceptance boundary. Search both states first; the maintainer reconciles its project ID. |
-| An Encore that no longer represents accepted work | Make the reliance limit visible. Change the underlying decision through the owning Rockstar; after acceptance, use the standing induction process to update the same closed Encore. |
+| An Encore that no longer represents accepted work | Check its Rockstar and sources, and make the affected reliance limit visible. Correct a mistaken account of intact accepted work through the standing review process. A substantive change to the governing decision belongs to its Rockstar; after acceptance, reassess the affected Encore scope and update the same closed issue when warranted. |
 
 Rockstars use **`work-order`**. Official Encores use **`core`** and share their Rockstar's four-digit hexadecimal suffix; their GitHub issue numbers are separate. A draft is not an official H record and does not receive `core`. A closed issue, successful test or available tool cannot substitute for the actual accepting decision.
 

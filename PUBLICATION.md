@@ -14,7 +14,7 @@ For future changes to this edition, recover the applicable current public Rockst
 
 **Current release owner:** [R-0008 — Prepare and publish the first public RLGWO release](https://github.com/theislampill/RLGWO/issues/15) is the distinct release order in this repository. The separate private migration was accepted and closed on its completed scope; its original record and evidence remain private. Historical references to that private R-0008 retain their own repository and decision cutoff. They do not reserve this repository's R-0008 identity or govern its new release work. Project IDs are scoped to their actual repository, and GitHub issue numbers are separate.
 
-The release order owns ordinary onboarding, package distribution and repository presentation. It preserves the accepted method and historical accounts. Its later H-0008 is commissioned only after the released work is verified, accepted and closed, with independent qualification and the owner's exact designation through the standing R-0006 process. No Encore is commissioned for the private migration.
+The release order owns ordinary onboarding, package distribution and repository presentation. It preserves the accepted method and historical accounts. The commissioned H-0008 work begins only after the released work is verified, accepted and closed, with independent qualification and the owner's exact designation through the standing R-0006 process. No Encore is commissioned for the private migration.
 
 ## Historical claims retained at their original scope
 
