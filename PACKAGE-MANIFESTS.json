@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "packages": {
+    "rlgwo": {
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 9835,
+          "sha256": "4d8f0eaaea69a32c77a8a45f506f0a74fb2594859aea8d54b7e12e03ed61a4ff"
+        },
+        {
+          "path": "references/CASES.md",
+          "bytes": 10487,
+          "sha256": "7ee5956adf78341b1ddb41fc49eb2700afa357052fd0e0801d01903610487eee"
+        },
+        {
+          "path": "references/DRAFTING.md",
+          "bytes": 35767,
+          "sha256": "70cd1c9086b9d0e7b9852a3faa86f058bf57088ac25c1284d11c34b6956f38a8"
+        },
+        {
+          "path": "references/EXAMPLE-ENGINEERING.md",
+          "bytes": 26581,
+          "sha256": "39253afefcc19d79a48446534e1f4c3a88bd303cd5347b348241a411e3a8566b"
+        },
+        {
+          "path": "references/EXAMPLE-RESEARCH.md",
+          "bytes": 30030,
+          "sha256": "2dc0b04924f09f8d62c1c69938626723208e1529f8f7f138aa3178be8509ae04"
+        },
+        {
+          "path": "references/FORMAT.md",
+          "bytes": 21587,
+          "sha256": "96bce0cee3064a1e3f5f37e3dfa648f35228e03ae2786fb962a94d277bf5f7dc"
+        },
+        {
+          "path": "references/REVIEW.md",
+          "bytes": 13656,
+          "sha256": "a3df58ef3376f9c411e85542b72e47690af1bcd7af9e0382e975842bcbfcfdbe"
+        },
+        {
+          "path": "references/STANDARD.md",
+          "bytes": 29961,
+          "sha256": "d3e064eafbd800f87068986a86b5779e293eedc1e0b4f1fc283d1b318d1282bb"
+        }
+      ],
+      "bytes": 177904,
+      "fingerprint": "rlgwo-sha256:52093335be4e0dbb614cf01d6615da4d9dd98672f9bbe740a63b2978805498e2"
+    },
+    "encore": {
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 10431,
+          "sha256": "e8d4fb9ef0237abb868664898dce6a09cdcd06eb6d2384636e64043c4b8fdd94"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 319,
+          "sha256": "81c38f94e61b232bcbf3dd887e4b93e25f134e865e23102a7ea9f4f3f5d8f3a5"
+        },
+        {
+          "path": "references/EXAMPLE.md",
+          "bytes": 14560,
+          "sha256": "4703358c84fc6839bbfd0dd825f786f057d98dfe62ec936405dd11b61c39b327"
+        },
+        {
+          "path": "references/FORMAT.md",
+          "bytes": 5041,
+          "sha256": "384d1c32e1cef486cbbf43ebeafe81e302fd038a1d7b713fbe4ceafca0132978"
+        },
+        {
+          "path": "references/INDUCTION.md",
+          "bytes": 12306,
+          "sha256": "eadc4b8327fd2dbecf610fd58c58aa79fa70ffb420ba3d790cef5688b04571fb"
+        },
+        {
+          "path": "references/README.md",
+          "bytes": 3822,
+          "sha256": "7b57604a40926563401e9d3c8f3ed91758292975c543abc32c4c212a4de42cf1"
+        },
+        {
+          "path": "references/STANDARD.md",
+          "bytes": 14348,
+          "sha256": "841d3859f23d056cdec06826175005910f8482cec00b34de13f9855c9718b375"
+        }
+      ],
+      "bytes": 60827,
+      "fingerprint": "encore-sha256:5c43f495c7269f776aff593cee977ea5d1a18fec2a7cac28e7f797329e65908a"
+    }
+  }
+}

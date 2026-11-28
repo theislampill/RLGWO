@@ -1,0 +1,12 @@
+interface:
+  display_name: Encore
+  short_description: Apply Encore induction and currentness decisions
+  default_prompt: Use $encore to assess this work order for a scoped Encore and identify
+    the supported next action.
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
