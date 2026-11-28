@@ -57,8 +57,8 @@
         },
         {
           "path": "agents/openai.yaml",
-          "bytes": 319,
-          "sha256": "81c38f94e61b232bcbf3dd887e4b93e25f134e865e23102a7ea9f4f3f5d8f3a5"
+          "bytes": 311,
+          "sha256": "40ba037357891ec3e07fa5c87a0f83741a1a260f150154428e5897eeacfeafbd"
         },
         {
           "path": "references/EXAMPLE.md",
@@ -86,8 +86,8 @@
           "sha256": "841d3859f23d056cdec06826175005910f8482cec00b34de13f9855c9718b375"
         }
       ],
-      "bytes": 60827,
-      "fingerprint": "encore-sha256:5c43f495c7269f776aff593cee977ea5d1a18fec2a7cac28e7f797329e65908a"
+      "bytes": 60819,
+      "fingerprint": "encore-sha256:20776e587e3ecce0c91c12ae1a4ac8c29f70415522798b2c0cbf76fd31711b6f"
     }
   }
 }

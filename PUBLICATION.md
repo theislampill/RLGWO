@@ -4,7 +4,7 @@ This edition presents the accepted RLGWO method and optional Encore process for 
 
 ## What the records mean
 
-The migrated historical set consists of seven `work-order` issues R-0001–R-0007 and seven `core` issues H-0001–H-0007. They preserve their project IDs, titles, supported outcomes, limitations and closed states. Their GitHub issue numbers are assigned in this repository. New commissioned work has its own actual issue. Search `is:issue label:work-order` or `is:issue label:core` across both open and closed states.
+The migrated historical set consists of seven `work-order` issues R-0001–R-0007 and seven `core` issues H-0001–H-0007. At migration they preserved their project IDs, titles, supported outcomes, limitations and closed states. Each issue's live state governs subsequent work, including a scoped reopening of its owning Rockstar. Their GitHub issue numbers are assigned in this repository. New commissioned work has its own actual issue. Search `is:issue label:work-order` or `is:issue label:core` across both open and closed states.
 
 Each H links to its R, and each R links to its H. Their migration carries forward earlier decisions; creating or closing an issue here is not a new acceptance, induction, human authentication or test result. The sanitized H accounts are not byte-identical copies of the accepted private text. The full originals and the detailed source-to-destination crosswalk remain private.
 
