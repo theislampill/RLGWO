@@ -11,6 +11,12 @@ The [license notice](LICENSE.md) carries forward the owner's selection of **Waqf
 | Five standalone files in `encore/` and seven-file `skills/encore/` package | The optional process, form, fictional example, application entry and host configuration. Portable references match the standalone source. This excludes the earlier icon. |
 | Sanitized GitHub records R-0001–R-0007 and H-0001–H-0007 | The owner's original contributions to those specifically enumerated carried-forward accounts. Raw comments, edit versions and original evidence are not part of this edition. This is no blanket grant over future records or other speakers' words. |
 
+## Specifically identified first-release additions
+
+The first-release decision on [R-0008](https://github.com/theislampill/RLGWO/issues/15) includes an explicit proposed scope addition under the **same** selected dated terms: the owner's original contributions to the new release order, its safe release/verification notes, the README/onboarding and contribution guidance, package build/verification tooling and manifests, and the later H-0008 account **if actually designated**. Third-party words, private evidence and materials the owner does not hold rights to license remain outside that grant.
+
+The grant for these identified additions is the owner's actual scope approval recorded with R-0008. Until that decision exists, this candidate asserts no new grant beyond the inherited scope above. Approval of an exact release does not automatically license every later comment, revision or future record. No new license version or broader rights are selected by the packaging changes.
+
 The record set is identified by project IDs, not by its GitHub issue numbers. GitHub Issues remains the canonical home; these files do not duplicate the full live records.
 
 ## Exclusions and outside rights

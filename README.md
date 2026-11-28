@@ -1,58 +1,69 @@
 # RLGWO
 
-**Research-Lab-Grade Work-Order.** A methodology for maintaining collaborative software projects, including open-source projects, across people and models with different capabilities.
+**Work orders and maintained project knowledge for human and AI contributors.**
 
-Use stronger reasoning where ambiguity is expensive: turn intent into an executable work order with clear scope, evidence, acceptance criteria and decision authority. A cheaper model or another contributor can then carry out the bounded work, and an independent reviewer can judge the result against the filed order. If the order needs to change, amend the same **Rockstar** so the next contributor inherits the decision. This is a coordination strategy, not a demonstrated general advantage for a particular model pairing.
+A **Research-Lab-Grade Work-Order (RLGWO)** turns an intention into work another contributor can execute and a reviewer can judge. It records the problem, scope, decisions, work units, evidence, acceptance criteria and authority, so a handoff does not depend on reconstructing the original conversation.
 
-## Find what stands and where to build next
+Use stronger reasoning where ambiguity is expensive, then let another person or model carry out the bounded work. This is a coordination strategy; the project does not claim a general performance advantage for a particular model pairing.
+
+| Record | What it gives the next contributor |
+|---|---|
+| **Rockstar — `R-xxxx`** | The governing work order: what to do, why, under whose authority, and what would establish completion. |
+| **Encore — `H-xxxx`** | An independently judged, officially inducted account of what stands, why it stands, where the evidence stops, and where new work can begin. An Encore is optional; a good ordinary record may already be enough. |
 
 **The Encore shows where to build from; the RLGWO defines, commissions, and helps certify what gets built next.**
 
-The RLGWO is optimized for doing and checking work. The Encore is optimized for maintaining what the work established: what stands, why it was chosen, where the evidence stops, and where there is room for genuinely new work. A good ordinary record may already be sufficient; an Encore must earn induction and is not mandatory for every task.
+## Start with a real example
 
-**Browse Rockstars and Encores in [GitHub Issues](https://github.com/theislampill/RLGWO/issues?q=is%3Aissue).** Issues are their canonical home in this project. Search across both open and closed records:
+1. Read [H-0001 — Maintain the decision-complete work-order method](https://github.com/theislampill/RLGWO/issues/8). Start with **“What stands and where changes belong”**, then its concrete maintenance decision. It shows what the method established and what the evidence does not establish.
+2. Follow its owning [R-0001 — Standalone standard, documentation and worked examples](https://github.com/theislampill/RLGWO/issues/1). Its specification, results and reopening rules show how the work was commissioned and judged. The historical supplements remain in that same issue thread.
+3. Choose a skill below, then use the contribution routes to decide your next action. The public teaching is self-contained; the [publication boundary](PUBLICATION.md) explains why some historical observations cannot be independently replayed from this edition.
 
-- `is:issue label:work-order` finds governing Rockstars.
-- `is:issue label:core` is the Hall of Fame: officially inducted Encores, including closed records. Do not add an open-only qualifier.
+GitHub Issues is the canonical home for both records. Browse **[all Rockstars](https://github.com/theislampill/RLGWO/issues?q=is%3Aissue%20label%3Awork-order)** or **[all inducted Encores](https://github.com/theislampill/RLGWO/issues?q=is%3Aissue%20label%3Acore)** across open **and closed** states. Closed Encores are normal maintained references. A record's current or stale scope is stated in its body.
 
-Read a current applicable Encore first, when one exists, then follow its link to the owning Rockstar before changing what stands. An absent, stale or inapplicable Encore sends you to the Rockstar and its sources. Historical non-owning records and draft or pilot Encores are not in those official record-type filters.
+## Choose and install a skill
 
-A Rockstar keeps its `R-xxxx` identity and owns the commission, current specification, substantive amendments, evidence and acceptance. An official Encore has a separate issue with its full accepted text, the `core` label, and `H-xxxx` using the **same four-digit hexadecimal suffix** as its Rockstar. Induction order assigns no number; gaps are valid. The two issues link to each other. A draft has no official H identity.
+| Your task | Complete package | Ask the agent to do this |
+|---|---|---|
+| Draft, review, file, amend, receive or continue a work order | [RLGWO](skills/rlgwo/SKILL.md): eight files, including all seven references | “Use the RLGWO skill to receive this work, recover its current owner and authority, and identify the next action.” |
+| Assess whether accepted work warrants an Encore; draft, review or maintain one | [Encore](skills/encore/SKILL.md): seven files, including five references and the host configuration | “Use the Encore skill to assess this accepted work and its ordinary record before proposing an induction.” |
 
-Encores are **closed maintained references**. Open or closed tracks work; current or stale is stated visibly in the Encore body. For a substantive change, propose an amendment on the owning Rockstar and reopen it when required. Record the new evidence or requirement, what changes, which earlier scope still stands, the affected verification and the decision authority. After accepted changes make an Encore stale, re-induct it through the standing induction owner and update the **same closed Encore issue**, preserving its earlier version and decision history. Editing an Encore cannot silently change the governing decision.
+Download the matching archives from [Releases](https://github.com/theislampill/RLGWO/releases), verify their checksums, and install the **whole** `rlgwo/` or `encore/` folder using your host's supported skill procedure. If no approved release is listed, the complete source folders above remain available; a version in a manifest is not evidence that a release was published.
 
-File a new Rockstar only for genuinely distinct work: explain why an adequate amendment would lose a real responsibility or acceptance boundary, and carry forward the constraints that still apply. A verified equivalent link correction can remain a small direct change under existing authority. A proposal or a prepared Markdown file does not establish that anything has been filed or authorized.
+**[Package versions, requirements, installation and verification → PACKAGES.md](PACKAGES.md)**
 
-**Reserved project ID:** `R-0008` is reserved for this publication migration; its governing record remains private. Its absence from the public issue search does not make that project ID available. Reconcile numbering with the maintainer before filing a new owner.
+The packages contain instructions and local teaching references. Your host must be able to read those references and support the actions you request. Installation does not grant GitHub access or permission to write. Explicit invocation, automatic invocation and actual live writing are different claims; use the qualification limits reported for the exact release you install.
 
-## Use the standalone method
+## Choose the right contribution route
 
-| Need | Start here |
+Start by finding the existing obligation, including closed records. Read a current applicable Encore when one exists, then its Rockstar and relevant sources.
+
+| What you found | Appropriate next step |
 |---|---|
-| Understand the definition and decision rules | [Standard](skills/rlgwo/references/STANDARD.md) |
-| Draft an executable and reviewable order | [Full form](skills/rlgwo/references/FORMAT.md) and [drafting guidance](skills/rlgwo/references/DRAFTING.md) |
-| Receive, amend or hand off existing work | [Current specification and amendments](skills/rlgwo/references/DRAFTING.md#10-maintain-one-current-specification-and-scoped-amendments), the complete [form](skills/rlgwo/references/FORMAT.md), and the standard's receiving rules |
-| Review whether the order can be executed and accepted | [Review guidance](skills/rlgwo/references/REVIEW.md) |
-| Study engineering work, correction and scoped acceptance | [Complete engineering example](skills/rlgwo/references/EXAMPLE-ENGINEERING.md) |
-| Study adverse, inconclusive and no-change outcomes | [Complete research example](skills/rlgwo/references/EXAMPLE-RESEARCH.md) |
-| Practice consequential changes and proportionate ordinary paths | [Cases](skills/rlgwo/references/CASES.md) |
+| An obvious, authorized spelling or equivalent-link correction | Make the bounded correction and verify it. A new work order is unnecessary. |
+| New evidence or a changed requirement within an existing obligation | Propose an amendment on its Rockstar. Preserve what was previously accepted; reopen that Rockstar when renewed substantive work requires it. |
+| A distinct obligation that an adequate amendment would lose | Propose a new Rockstar, explaining the separate responsibility or acceptance boundary. Search both states first; the maintainer reconciles its project ID. |
+| An Encore that no longer represents accepted work | Make the reliance limit visible. Change the underlying decision through the owning Rockstar; after acceptance, use the standing induction process to update the same closed Encore. |
 
-A substantive order connects the problem and evidence to an approach, deliverables, actual work units and dependencies, authority, discriminating acceptance and truthful continuation. The full form is the default for serious work; sections may be combined and a justified concise order may suit genuinely simple work. Depth means supplying the decisions needed to do and judge the work, not reaching a word count. The examples are complete fictional teaching cases.
+Rockstars use **`work-order`**. Official Encores use **`core`** and share their Rockstar's four-digit hexadecimal suffix; their GitHub issue numbers are separate. A draft is not an official H record and does not receive `core`. A closed issue, successful test or available tool cannot substitute for the actual accepting decision.
 
-The method is portable. Use other projects' actual trackers, ownership and filing conventions; the GitHub record types above are this project's application of the method.
+See **[CONTRIBUTING.md](CONTRIBUTING.md)** for issue proposals, focused pull requests, evidence and package changes. Current first-release work is governed by **[R-0008](https://github.com/theislampill/RLGWO/issues/15)**. **[R-0006](https://github.com/theislampill/RLGWO/issues/6)** owns standing Encore induction and re-induction.
 
-## Apply the skills and optional Encore process
+## Read the method without installing anything
 
-Use the **complete eight-file** [RLGWO skill](skills/rlgwo/SKILL.md), including all seven references. Copy the folder intact into a host that supports locally supplied skills, follow that host's installation procedure, and explicitly ask the agent to apply it. The repository folder is not itself an installation, and source text does not establish automatic invocation in every host.
+| Need | Reference |
+|---|---|
+| Definition, ownership, authority and acceptance | [RLGWO standard](skills/rlgwo/references/STANDARD.md) |
+| Build a complete executable order | [Full form](skills/rlgwo/references/FORMAT.md) and [drafting guidance](skills/rlgwo/references/DRAFTING.md) |
+| Continue or amend existing work | [Current specification and scoped amendments](skills/rlgwo/references/DRAFTING.md#10-maintain-one-current-specification-and-scoped-amendments) |
+| Review what the order actually supports | [Review method](skills/rlgwo/references/REVIEW.md) |
+| Follow complete fictional cases | [Engineering and its lifecycle](skills/rlgwo/references/EXAMPLE-ENGINEERING.md), [research](skills/rlgwo/references/EXAMPLE-RESEARCH.md), and [matched cases](skills/rlgwo/references/CASES.md) |
+| Understand optional Encore practice | [Overview](encore/README.md), [standard](encore/STANDARD.md), [form](encore/FORMAT.md), [induction](encore/INDUCTION.md), and [complete fictional example](encore/EXAMPLE.md) |
 
-The [Encore overview](encore/README.md), [standard](encore/STANDARD.md), [format](encore/FORMAT.md), [induction process](encore/INDUCTION.md) and [complete fictional example](encore/EXAMPLE.md) form the adopted **optional** process. The adoption wording reflects the current optional status. The **complete seven-file** [Encore skill](skills/encore/SKILL.md) applies that process; an earlier icon with unverified rights provenance is omitted. Adoption, a technical pass and official induction remain separate acts.
+The full form is the default for serious work. A justified concise order can suit a small undertaking; an ordinary correction may need no order at all. Depth means supplying the decisions needed to do and judge the work, not reaching a word count. In another project, use that project's real tracker, ownership and authority rather than importing this repository's issue conventions.
 
-When authorized GitHub writing is available, use the skills to find, file, update and receive the canonical issues, then verify the actual body, labels, links and relevant state. Without writing access, return the exact proposed title, full body, labels and links for the authorized filer, clearly stating that nothing was filed or updated. Drafts and supporting evidence may be files; they are not duplicate live Rockstars or Encores.
+## Evidence and reuse rights
 
-Changes to the method belong to [R-0001](https://github.com/theislampill/RLGWO/issues/1); changes in how the RLGWO skill applies unchanged rules belong to [R-0002](https://github.com/theislampill/RLGWO/issues/2). Named-host qualification belongs to [R-0003](https://github.com/theislampill/RLGWO/issues/3). Optional Encore rules belong to [R-0004](https://github.com/theislampill/RLGWO/issues/4), and their skill application to [R-0005](https://github.com/theislampill/RLGWO/issues/5). Settle a changed source rule before requalifying the dependent application. The standing induction owner, [R-0006](https://github.com/theislampill/RLGWO/issues/6), evaluates each candidate separately and cannot certify its own Encore.
+The seven migrated Rockstar/Encore pairs retain full safe specifications, material decisions, adverse results and historical limits. The private originals and raw evaluation material were not imported. Earlier observations apply to their named historical subjects; the release's fresh package and reader checks are reported separately. See [PUBLICATION.md](PUBLICATION.md) and [R-0007's historical readiness account](https://github.com/theislampill/RLGWO/issues/7).
 
-## Verification and reuse rights
-
-This is the sanitized edition prepared for public readers. [R-0007](https://github.com/theislampill/RLGWO/issues/7) records the historical release review and its limits. Seven Rockstars and seven Encores carry forward their project identities, supported outcomes and closed states; their GitHub numbers are specific to this repository. The complete originals, raw evaluation material and historical evidence remain private. [Publication and evidence](PUBLICATION.md) explains what is carried forward and withheld. [Package identities](PACKAGES.md) identifies these distribution bytes. Earlier tests were performed on their named historical subjects; this edition does not claim those tests ran again on changed bytes.
-
-The selected licensing description is **publicly available under Waqf-DPL Level 1 Isnad**, for identified material the owner has rights to license. [LICENSE.md](LICENSE.md) pins the authoritative Arabic **draft dated 2026-08-31**, including all general conditions and §3. [LICENSE-SCOPE.md](LICENSE-SCOPE.md) states the covered material and rights boundaries. No OSI approval or unrestricted-use claim is made. Repository visibility and release require separate approval.
+Identified owner-controlled material is **publicly available under Waqf-DPL Level 1 Isnad**, subject to the authoritative **Arabic draft dated 2026-08-31**, including all general conditions in §3. Read [LICENSE.md](LICENSE.md), [LICENSE-SCOPE.md](LICENSE-SCOPE.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). No OSI approval, unrestricted-use or automatic future-version claim is made. A license notice does not itself authorize publication.

@@ -1,7 +1,58 @@
-# Distribution package identities
+# Skill packages
 
-Copy each complete package folder. RLGWO has **eight files**: its entry point and seven references. Encore has **seven files**: its entry point, five references and `agents/openai.yaml`. No icon is distributed. The five Encore references match the standalone `encore/` documents byte for byte.
+The first proposed distribution version is **0.1.0**. The version identifies the distribution and appears in the ZIP filenames and manifests; actual availability is shown on the Releases page. A package fingerprint identifies the exact paths and bytes of its skill files. The version is recorded outside the skill folders and does not change the method's own edition status.
 
-The exact path, byte length and SHA-256 of each file are in [PACKAGE-MANIFESTS.json](PACKAGE-MANIFESTS.json). For each package, sort package-relative paths lexically, concatenate one UTF-8 line per file containing the lowercase SHA-256, two spaces, the path with `/` separators and one LF; hash those lines with SHA-256. The fingerprint is `<package>-sha256:<digest>`. The manifest lives outside the hashed package. Missing or extra distribution files require reconciliation.
+| Skill | Release archive | Contents |
+| --- | --- | --- |
+| RLGWO | `rlgwo-0.1.0.zip` | `rlgwo/` with `SKILL.md` and seven references, eight files total |
+| Encore | `encore-0.1.0.zip` | `encore/` with `SKILL.md`, five references, and `agents/openai.yaml`, seven files total |
 
-These fingerprints identify this distribution. They do not establish installation, automatic invocation, owner acceptance or a rerun of earlier qualification. Refer to the corresponding carried-forward Rockstar for historical results and their access limits.
+The Encore references match the standalone [Encore documents](encore/) byte for byte. The package manifests omit an icon.
+
+## Download and verify
+
+The intended GitHub release has four assets: the two ZIP archives, `release-manifest.json`, and `SHA256SUMS`. Use the named ZIP archives from the [Releases page](https://github.com/theislampill/RLGWO/releases) when published. If no approved release is listed, use `skills/rlgwo/` or `skills/encore/` from an exact source checkout as the complete package folder. A staged version or branch does not itself establish publication.
+
+To check the download, place all four assets in one directory and run the following from that directory on a system with `sha256sum`:
+
+```sh
+sha256sum -c SHA256SUMS
+```
+
+`release-manifest.json` records the distribution version, the expected SHA-256 and byte length of each ZIP, and the paths, SHA-256 hashes, byte lengths, and fingerprints of the skill files. [PACKAGE-MANIFESTS.json](PACKAGE-MANIFESTS.json) records the same version and skill file identities in the source checkout.
+
+To calculate a package fingerprint, sort its package-relative paths lexically. For each path, concatenate the lowercase file SHA-256, two spaces, the path using `/` separators, and one LF. Hash the resulting UTF-8 bytes with SHA-256 and prefix the digest with `<package>-sha256:`. For example, the RLGWO fingerprint begins with `rlgwo-sha256:`.
+
+## Extract and invoke
+
+Extract the selected ZIP and keep the top-level `rlgwo/` or `encore/` folder intact. Follow your local skill host’s instructions to install the whole folder. Place `SKILL.md` directly inside the named package folder with its `references/` directory and, for Encore, its `agents/` directory beside it. After your host loads the skill, explicitly ask the agent to apply RLGWO or Encore to your task.
+
+Checksums verify distribution bytes. Installation, host discovery, explicit or automatic invocation, and live-write behavior each require validation on the host where they will be used. Historical results and their scope are recorded in [Publication and evidence](PUBLICATION.md).
+
+### Codex: project-local installation
+
+Codex supports local skills under a project's `.agents/skills/` directory. Follow the current [official skill documentation](https://learn.chatgpt.com/docs/build-skills) for your installed host. You need a working Codex installation/session, local file access to the complete package and its references, and the permissions required for your actual task. These instruction packages have no Python or Node runtime dependency; Python is used only to build release assets.
+
+From your project's root, extract the chosen archive into `.agents/skills/`. For example, on a system with `unzip`, using the actual path to your verified download:
+
+```sh
+mkdir -p .agents/skills
+unzip /path/to/rlgwo-0.1.0.zip -d .agents/skills
+```
+
+For Encore, use `encore-0.1.0.zip` instead. The resulting entry points must be `.agents/skills/rlgwo/SKILL.md` and `.agents/skills/encore/SKILL.md`, with all their sibling package files intact. Use a fresh destination; if replacing an existing installation, preserve its version first and replace the complete package deliberately instead of combining files from different versions.
+
+Start a fresh Codex session in that project and confirm the installed skill is available. Explicitly invoke `$rlgwo` or `$encore` with your task. If another installation has the same skill name, select/check the intended project path; matching names alone do not identify the bytes. The [Codex App Server](https://learn.chatgpt.com/docs/app-server) also supports an explicit skill input with its exact path for clients that use that interface.
+
+Encore's supplied configuration disables implicit invocation. The RLGWO package does not supply an implicit-invocation override. The release qualification records the actual host and route observed; neither this layout nor a successful explicit invocation establishes automatic triggering or support for every host. Other hosts need their own supported whole-folder installation procedure and appropriate qualification.
+
+## Build the release assets
+
+Use Python 3.10 or later from the repository root. Choose a new or existing output directory on a filesystem that supports hard links.
+
+```sh
+python tools/package_skills.py --output ../release-build
+(cd ../release-build && sha256sum -c SHA256SUMS)
+```
+
+The builder validates the source manifest against the complete contents of both skill folders before writing any assets. If an output name already exists, the builder accepts an identical regular file and rejects conflicting contents or file types. Each ZIP contains only its package files, in lexical path order, with stored (uncompressed) entries, a fixed timestamp of 1980-01-01 00:00:00, and regular-file mode 0644. The manifests and checksum file are outside the package folders.

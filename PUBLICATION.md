@@ -4,7 +4,7 @@ This edition presents the accepted RLGWO method and optional Encore process for 
 
 ## What the records mean
 
-The seven `work-order` issues R-0001–R-0007 and seven `core` issues H-0001–H-0007 preserve their project IDs, titles, supported outcomes, limitations and closed states. Their GitHub issue numbers are assigned in this repository. Search `is:issue label:work-order` or `is:issue label:core` across both open and closed states.
+The migrated historical set consists of seven `work-order` issues R-0001–R-0007 and seven `core` issues H-0001–H-0007. They preserve their project IDs, titles, supported outcomes, limitations and closed states. Their GitHub issue numbers are assigned in this repository. New commissioned work has its own actual issue. Search `is:issue label:work-order` or `is:issue label:core` across both open and closed states.
 
 Each H links to its R, and each R links to its H. Their migration carries forward earlier decisions; creating or closing an issue here is not a new acceptance, induction, human authentication or test result. The sanitized H accounts are not byte-identical copies of the accepted private text. The full originals and the detailed source-to-destination crosswalk remain private.
 
@@ -12,7 +12,9 @@ Public records state historical acceptance as the recorded decision at its state
 
 For future changes to this edition, recover the applicable current public Rockstar and authority, then amend/reopen it if substantive work is warranted. Keep its Encore closed as a maintained reference, visibly mark affected stale scope, and use the standing R-0006 process for affected re-induction. An adequate ordinary record, a direct factual or verified-equivalent link correction, and a supported no-change outcome remain valid routes. This migration does not authorize changes in the private original.
 
-**Reserved project ID:** `R-0008` is reserved for this publication migration; its governing record remains private. Its absence from the public issue search does not make that project ID available. Reconcile numbering with the maintainer before filing a new owner.
+**Current release owner:** [R-0008 — Prepare and publish the first public RLGWO release](https://github.com/theislampill/RLGWO/issues/15) is the distinct release order in this repository. The separate private migration was accepted and closed on its completed scope; its original record and evidence remain private. Historical references to that private R-0008 retain their own repository and decision cutoff. They do not reserve this repository's R-0008 identity or govern its new release work. Project IDs are scoped to their actual repository, and GitHub issue numbers are separate.
+
+The release order owns ordinary onboarding, package distribution and repository presentation. It preserves the accepted method and historical accounts. Its later H-0008 is commissioned only after the released work is verified, accepted and closed, with independent qualification and the owner's exact designation through the standing R-0006 process. No Encore is commissioned for the private migration.
 
 ## Historical claims retained at their original scope
 
