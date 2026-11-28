@@ -1,11 +1,11 @@
 # Skill packages
 
-The distribution version is **0.1.1**. The version identifies the distribution and appears in the `.skill` filenames and manifests; actual availability is shown on the Releases page. A package fingerprint identifies the exact paths and bytes of its skill files. The version is recorded outside the skill folders and does not change the method's own edition status.
+The distribution version remains **0.1.0**, as directed by the owner. Both the original `.zip` downloads and the corrected `.skill` downloads use that version; their exact download revision is identified by filenames, hashes and the release receipt. A package fingerprint identifies the exact paths and bytes of its skill files. The version is recorded outside the skill folders and does not change the method's own edition status. Actual availability is shown on the Releases page. The [distribution correction](#distribution-correction) distinguishes the corrected main source from the unchanged original v0.1.0 tag.
 
 | Skill | Release archive | Contents |
 | --- | --- | --- |
-| RLGWO | `rlgwo-0.1.1.skill` | `rlgwo/` with `SKILL.md` and seven references, eight files total |
-| Encore | `encore-0.1.1.skill` | `encore/` with `SKILL.md`, five references, and `agents/openai.yaml`, seven files total |
+| RLGWO | `rlgwo-0.1.0.skill` | `rlgwo/` with `SKILL.md` and seven references, eight files total |
+| Encore | `encore-0.1.0.skill` | `encore/` with `SKILL.md`, five references, and `agents/openai.yaml`, seven files total |
 
 Each `.skill` file is a ZIP-format archive containing the complete named skill folder. This is the project's distribution naming convention; it does not establish native archive import on every host. Use a ZIP-capable extractor. If your extractor requires a `.zip` extension, renaming a local copy leaves its bytes and SHA-256 unchanged.
 
@@ -13,7 +13,9 @@ The Encore references match the standalone [Encore documents](encore/) byte for 
 
 ## Download and verify
 
-The intended v0.1.1 GitHub release has four assets: the two `.skill` files, `release-manifest.json`, and `SHA256SUMS`. Use all four files from the same release on the [Releases page](https://github.com/theislampill/RLGWO/releases); do not mix manifests or checksums from different versions. If v0.1.1 is not yet listed, this version is prepared source only: use `skills/rlgwo/` or `skills/encore/` from an exact source checkout as the complete package folder. A staged version or branch does not itself establish publication.
+The corrected [v0.1.0 release](https://github.com/theislampill/RLGWO/releases/tag/v0.1.0) uses four current files: `rlgwo-0.1.0.skill`, `encore-0.1.0.skill`, `release-manifest.json`, and `SHA256SUMS`. Use that complete set together. If those corrected files are not yet listed, use `skills/rlgwo/` or `skills/encore/` from an exact corrected source checkout as the complete package folder. A staged version or branch does not itself establish publication.
+
+Two additional files, `release-manifest.original.json` and `SHA256SUMS.original`, preserve the original metadata. `SHA256SUMS.original` still names the original `.zip` files and `release-manifest.json`. These are historical records, not part of the four current files. Do not mix them with the current downloads or use them for current verification. Use only the current `SHA256SUMS` with the four current files. The release note records the actual distribution correction and its source; the original tag alone does not identify the corrected builder or tests.
 
 To check the download, place all four assets in one directory and run the following from that directory on a system with `sha256sum`:
 
@@ -39,22 +41,24 @@ From your project's root, extract the chosen archive into `.agents/skills/`. For
 
 ```sh
 mkdir -p .agents/skills
-unzip /path/to/rlgwo-0.1.1.skill -d .agents/skills
+unzip /path/to/rlgwo-0.1.0.skill -d .agents/skills
 ```
 
-For Encore, use `encore-0.1.1.skill` instead. The resulting entry points must be `.agents/skills/rlgwo/SKILL.md` and `.agents/skills/encore/SKILL.md`, with all their sibling package files intact. Use a fresh destination; if replacing an existing installation, preserve its version first and replace the complete package deliberately instead of combining files from different versions.
+For Encore, use `encore-0.1.0.skill` instead. The resulting entry points must be `.agents/skills/rlgwo/SKILL.md` and `.agents/skills/encore/SKILL.md`, with all their sibling package files intact. Use a fresh destination; if replacing an existing installation, preserve its version first and replace the complete package deliberately instead of combining files from different versions.
 
 Start a fresh Codex session in that project and confirm the installed skill is available. Explicitly invoke `$rlgwo` or `$encore` with your task. If another installation has the same skill name, select/check the intended project path; matching names alone do not identify the bytes. The [Codex App Server](https://learn.chatgpt.com/docs/app-server) also supports an explicit skill input with its exact path for clients that use that interface.
 
 Encore's supplied metadata sets `allow_implicit_invocation: false`; a host must accept that metadata for the setting to apply. Its declared products are `chatgpt`, `codex` and `atlas`. The RLGWO package does not supply an implicit-invocation override. The release qualification records the actual host and route observed; neither this layout nor a successful explicit invocation establishes automatic triggering, policy enforcement or support for every host. Other hosts need their own supported whole-folder installation procedure and appropriate qualification.
 
-## The 0.1.1 packaging correction
+## Distribution correction
 
-The original v0.1.0 source had a stale Encore test baseline: it expected 60,827 unpacked bytes and the fingerprint from before the eight-byte `  - api` line was removed. The repaired package and source manifest correctly contained 60,819 bytes. A fresh run on the published commit produced **nine passing tests and one failing test**. Earlier passing builder checks did not establish a passing suite on that final repaired source.
+The original v0.1.0 tag remains fixed at commit `3b44c540f9eb9f2ff1d505a684edcd71e45ebe6a`. That source has a stale Encore test baseline: it expects 60,827 unpacked bytes and the fingerprint from before the eight-byte `  - api` line was removed. The repaired package and source manifest correctly contain 60,819 bytes. A fresh run on that published commit produced **nine passing tests and one failing test**. Its builder still generates the original `.zip` names. Earlier passing builder checks did not establish a passing suite on that final repaired source, and correcting main does not alter the tagged source.
 
-The 0.1.1 correction updates the test's expected Encore size and fingerprint to the independently verified package identity, changes the builder's download names to `.skill`, and updates the distribution version, affected filename checks and installation guidance. It retains independent fixed test expectations and the existing complete-member, deterministic-build and rejection controls. See [R8's correction amendment](https://github.com/theislampill/RLGWO/issues/15#issuecomment-7235656256) for the reproduced failure and the correction's acceptance boundary.
+The corrected main source updates the test's expected Encore size and fingerprint to the independently verified package identity, changes the builder's download names to `.skill`, and aligns the affected filename checks and installation guidance with distribution version 0.1.0. It retains independent fixed test expectations and the existing complete-member, deterministic-build and rejection controls. The corrected source's ten-test result applies to its recorded revision, not to the unchanged original tag. See [R8's correction amendment](https://github.com/theislampill/RLGWO/issues/15#issuecomment-7235656256) for the reproduced failure and the correction's acceptance boundary.
 
-All files inside both skill folders are unchanged. The deterministic `.skill` archives have the same bytes as the original v0.1.0 ZIP downloads: RLGWO SHA-256 `41687b2312babf3e64e5ad29c9d394b7addc10ba6c4af996b18ad1b43348ddff`; Encore SHA-256 `3937cb6cd8eab869e39091728f053eac4d28171e3b2911e731b154026e8306c1`. Their outer filenames change. The generated release manifest and checksum file also change to identify version 0.1.1 and those filenames. The v0.1.0 tag, downloads and delivery receipts remain historical records of what was published.
+The executor briefly published v0.1.1 before the owner clarified that the distribution must remain v0.1.0; that mistaken-version release is withdrawn. The [owner's version decision](https://github.com/theislampill/RLGWO/issues/15#issuecomment-7235972958) preserves the original v0.1.0 tag and directs the correction of its existing release. Use the exact corrected source commit identified in R8's correction receipt for the current builder and tests; checking out the original tag reproduces the historical source instead.
+
+All files inside both skill folders are unchanged. The deterministic `.skill` archives have the same bytes as the original v0.1.0 ZIP downloads: RLGWO SHA-256 `41687b2312babf3e64e5ad29c9d394b7addc10ba6c4af996b18ad1b43348ddff`; Encore SHA-256 `3937cb6cd8eab869e39091728f053eac4d28171e3b2911e731b154026e8306c1`. Their outer filenames change. The current release manifest and checksum file identify version 0.1.0 and the `.skill` names. Original metadata is retained under the `.original` names above; the original tag and delivery receipts preserve what was published and observed before this correction.
 
 The corrected suite and archive checks concern source and distribution integrity. They do not establish native `.skill` import or a new installed invocation. The native observations below retain their original archive names and exact subjects; byte equality preserves the connection to those unchanged package contents without claiming a fresh host run.
 
@@ -70,7 +74,7 @@ Earlier Linux CLI 0.172.0-alpha.2 startup failures remain unavailable-host obser
 
 ## Build the release assets
 
-Use Python 3.10 or later from the repository root. Choose a new or existing output directory on a filesystem that supports hard links.
+Use Python 3.10 or later from the repository root at the exact corrected source commit identified in R8's correction receipt. The unchanged original v0.1.0 tag has the historical builder and stale test baseline described above. Choose a new or existing output directory on a filesystem that supports hard links.
 
 ```sh
 python tools/package_skills.py --output ../release-build
