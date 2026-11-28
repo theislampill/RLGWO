@@ -192,7 +192,7 @@ def build(output: Path) -> None:
     packages = {name: read_package(skills / name, name, manifest["packages"][name])
                 for name in PACKAGE_NAMES}
     version = manifest["version"]
-    files = {f"{name}-{version}.zip": make_zip(name, data) for name, data in packages.items()}
+    files = {f"{name}-{version}.skill": make_zip(name, data) for name, data in packages.items()}
     archives = {name: {"bytes": len(data), "sha256": sha256(data)} for name, data in files.items()}
     release_manifest = {**manifest, "archives": archives}
     files["release-manifest.json"] = (

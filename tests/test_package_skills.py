@@ -19,11 +19,11 @@ BASELINES = {
         "rlgwo-sha256:52093335be4e0dbb614cf01d6615da4d9dd98672f9bbe740a63b2978805498e2",
     ),
     "encore": (
-        7, 60827,
-        "encore-sha256:5c43f495c7269f776aff593cee977ea5d1a18fec2a7cac28e7f797329e65908a",
+        7, 60819,
+        "encore-sha256:20776e587e3ecce0c91c12ae1a4ac8c29f70415522798b2c0cbf76fd31711b6f",
     ),
 }
-OUTPUTS = {"rlgwo-0.1.0.zip", "encore-0.1.0.zip", "release-manifest.json", "SHA256SUMS"}
+OUTPUTS = {"rlgwo-0.1.1.skill", "encore-0.1.1.skill", "release-manifest.json", "SHA256SUMS"}
 
 
 def digest(data):
@@ -70,7 +70,7 @@ class PackagingTest(unittest.TestCase):
 
         manifest = json.loads((first / "release-manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["schema"], 1)
-        self.assertEqual(manifest["version"], "0.1.0")
+        self.assertEqual(manifest["version"], "0.1.1")
         source_manifest = json.loads((ROOT / "PACKAGE-MANIFESTS.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["packages"], source_manifest["packages"])
         self.assertEqual(set(manifest["packages"]), set(BASELINES))
@@ -78,7 +78,7 @@ class PackagingTest(unittest.TestCase):
 
         for package, (count, size, fingerprint) in BASELINES.items():
             with self.subTest(package=package):
-                archive_name = f"{package}-0.1.0.zip"
+                archive_name = f"{package}-0.1.1.skill"
                 archive_path = first / archive_name
                 archive = archive_path.read_bytes()
                 self.assertEqual(manifest["archives"][archive_name], {
@@ -170,13 +170,13 @@ class PackagingTest(unittest.TestCase):
         output = self.scratch / "build"
         output.mkdir()
         (output / "unrelated.txt").write_bytes(b"keep me")
-        (output / "rlgwo-0.1.0.zip").write_bytes(b"preexisting")
+        (output / "rlgwo-0.1.1.skill").write_bytes(b"preexisting")
         result = self.run_build(output)
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("conflict", result.stderr)
         self.assertEqual({path.name: path.read_bytes() for path in output.iterdir()}, {
             "unrelated.txt": b"keep me",
-            "rlgwo-0.1.0.zip": b"preexisting",
+            "rlgwo-0.1.1.skill": b"preexisting",
         })
 
     def test_retry_keeps_identical_outputs_and_unrelated_files(self):

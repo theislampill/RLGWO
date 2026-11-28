@@ -2,7 +2,7 @@
 
 **Work orders and maintained project knowledge for human and AI contributors.**
 
-A **Research-Lab-Grade Work-Order (RLGWO)** turns an intention into work another contributor can execute and a reviewer can judge. It records the problem, scope, decisions, work units, evidence, acceptance criteria and authority, so a handoff does not depend on reconstructing the original conversation.
+A **Research-Lab-Grade Work-Order (RLGWO)** turns an idea into work another person or AI agent can carry out and review. Its **Rockstar** records the task, boundaries, decisions and evidence required for acceptance. An optional **Encore** explains what accepted work established, its limits, and where to build next.
 
 Use stronger reasoning where ambiguity is expensive, then let another person or model carry out the bounded work. This is a coordination strategy; the project does not claim a general performance advantage for a particular model pairing.
 
@@ -28,7 +28,7 @@ GitHub Issues is the canonical home for both records. Browse **[all Rockstars](h
 | Draft, review, file, amend, receive or continue a work order | [RLGWO](skills/rlgwo/SKILL.md): eight files, including all seven references | “Use the RLGWO skill to receive this work, recover its current owner and authority, and identify the next action.” |
 | Assess whether accepted work warrants an Encore; draft, review or maintain one | [Encore](skills/encore/SKILL.md): seven files, including five references and the host configuration | “Use the Encore skill to assess this accepted work and its ordinary record before proposing an induction.” |
 
-Download the matching archives from [Releases](https://github.com/theislampill/RLGWO/releases), verify their checksums, and install the **whole** `rlgwo/` or `encore/` folder using your host's supported skill procedure. If no approved release is listed, the complete source folders above remain available; a version in a manifest is not evidence that a release was published.
+Download the matching `.skill` files from [Releases](https://github.com/theislampill/RLGWO/releases), verify their checksums, and install the **whole** `rlgwo/` or `encore/` folder using your host's supported skill procedure. Each `.skill` file is a ZIP-format archive; local Codex use requires extracting the complete folder. The original v0.1.0 downloads used `.zip` names; see the [0.1.1 packaging correction](PACKAGES.md#the-011-packaging-correction). If the corrected release is not yet listed, the complete source folders above remain available; a version in a manifest is not evidence that a release was published.
 
 **[Package versions, requirements, installation and verification → PACKAGES.md](PACKAGES.md)**
 
